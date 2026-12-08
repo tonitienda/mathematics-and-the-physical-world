@@ -1,0 +1,9 @@
+[project]
+name = "mathematics-and-the-physical-world"
+version = "0.1.0"
+description = "Scientific learning experiments"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "sympy", "matplotlib", "jupyter"]
+
+[tool.uv]
+package = false
