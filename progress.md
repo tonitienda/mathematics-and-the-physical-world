@@ -1,28 +1,26 @@
 # Learning progress
 
-Last initialized: 2026-12-08.
+Last updated: 2026-12-09.
 
 ## Current state
 
-- Completed sessions: 0
-- Mathematical assessment: in progress (Q1–Q5 answered; Q6 pending)
+- Completed sessions: 1
+- Mathematical assessment: completed (Q1–Q11)
 - Physical intuition assessment: not started
-- Demonstrated mastery: not yet assessed
+- Demonstrated understanding: elementary calculus, basic vectors, scaling and dimensional analysis; retention and advanced topics not yet assessed
 - Curriculum: provisional, pending assessments
 
 ## Next session
 
-**0.1 — Resume mathematical background assessment at Q6 (force components).** See [session record](lessons/00/session-0.1.md). Continue with vectors, linear algebra, calculus and mathematical reasoning. Present one question at a time; adapt difficulty.
-
-Then: 0.2 — Physical intuition assessment; adapt curriculum based on both assessments.
+**0.2 — Physical intuition assessment.** Explore forces, motion, energy, pressure, temperature and materials interactively, one question at a time. Adapt curriculum after both assessments. See [mathematical assessment record](lessons/00/session-0.1.md).
 
 ## Session history
 
-No sessions completed yet.
+- 2026-12-08 to 2026-12-09: Session 0.1 completed; see [assessment](lessons/00/session-0.1.md).
 
 ## Pending questions and review
 
-Revisit quadratic vs exponential terminology, rearranging equations, sine/cosine, Pythagorean theorem and verification habits. Q6 remains unanswered.
+Revisit quadratic vs exponential terminology, rearranging equations, sine/cosine, Pythagorean theorem, matrix multiplication conventions, average velocity, stress definition and verification habits. No unanswered assessment questions.
 
 ## Evidence rubric
 
